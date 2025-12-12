@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,500;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,67 +6,82 @@
 
 @layer base {
   :root {
-    /* Cosmic Space Theme */
-    --background: 235 45% 8%;
-    --foreground: 220 30% 95%;
+    /* Modern Cosmic Aurora Theme */
+    --background: 250 35% 5%;
+    --foreground: 210 40% 98%;
 
-    --card: 235 40% 12%;
-    --card-foreground: 220 30% 95%;
+    --card: 250 30% 8%;
+    --card-foreground: 210 40% 98%;
 
-    --popover: 235 40% 12%;
-    --popover-foreground: 220 30% 95%;
+    --popover: 250 30% 10%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 270 60% 65%;
-    --primary-foreground: 235 45% 8%;
+    --primary: 280 85% 65%;
+    --primary-foreground: 250 35% 5%;
 
-    --secondary: 235 35% 18%;
-    --secondary-foreground: 220 30% 95%;
+    --secondary: 250 25% 14%;
+    --secondary-foreground: 210 40% 98%;
 
-    --muted: 235 30% 20%;
-    --muted-foreground: 220 20% 65%;
+    --muted: 250 20% 18%;
+    --muted-foreground: 210 20% 60%;
 
-    --accent: 190 70% 55%;
-    --accent-foreground: 235 45% 8%;
+    --accent: 175 85% 50%;
+    --accent-foreground: 250 35% 5%;
 
-    --destructive: 0 62.8% 60%;
+    --destructive: 0 72% 51%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 235 30% 22%;
-    --input: 235 30% 22%;
-    --ring: 270 60% 65%;
+    --border: 250 25% 18%;
+    --input: 250 25% 18%;
+    --ring: 280 85% 65%;
 
-    --radius: 1rem;
+    --radius: 1.25rem;
 
-    /* Custom Cosmic Colors */
-    --cosmic-purple: 270 60% 65%;
-    --cosmic-cyan: 190 70% 55%;
-    --cosmic-gold: 45 90% 65%;
-    --cosmic-pink: 330 70% 70%;
-    --cosmic-deep: 235 45% 8%;
-    --cosmic-nebula: 280 50% 45%;
-    --cosmic-star: 45 100% 85%;
+    /* Cosmic Color Palette */
+    --cosmic-violet: 280 85% 65%;
+    --cosmic-purple: 265 75% 55%;
+    --cosmic-indigo: 245 70% 50%;
+    --cosmic-cyan: 175 85% 50%;
+    --cosmic-teal: 170 70% 45%;
+    --cosmic-gold: 42 95% 58%;
+    --cosmic-amber: 38 90% 50%;
+    --cosmic-rose: 340 75% 60%;
+    --cosmic-pink: 320 80% 65%;
+    --cosmic-deep: 250 35% 5%;
+    --cosmic-nebula: 275 60% 40%;
+    --cosmic-star: 45 100% 88%;
+    --cosmic-silver: 220 15% 75%;
 
-    /* Gradients */
-    --gradient-cosmic: linear-gradient(135deg, hsl(270 60% 40%) 0%, hsl(235 45% 15%) 50%, hsl(190 70% 30%) 100%);
-    --gradient-nebula: linear-gradient(180deg, hsl(280 50% 25%) 0%, hsl(235 45% 8%) 100%);
-    --gradient-aurora: linear-gradient(135deg, hsl(270 60% 55% / 0.3) 0%, hsl(190 70% 55% / 0.3) 100%);
-    --gradient-card: linear-gradient(145deg, hsl(235 40% 14%) 0%, hsl(235 40% 10%) 100%);
+    /* Badge Colors */
+    --badge-gold: 42 95% 58%;
+    --badge-silver: 220 15% 70%;
+    --badge-copper: 25 80% 50%;
+
+    /* Emotion Colors */
+    --emotion-calm: 175 85% 50%;
+    --emotion-happy: 42 95% 58%;
+    --emotion-anxious: 340 75% 60%;
+    --emotion-sad: 245 70% 50%;
+    --emotion-excited: 280 85% 65%;
+    --emotion-neutral: 220 15% 55%;
 
     /* Shadows */
-    --shadow-glow-purple: 0 0 40px hsl(270 60% 65% / 0.3);
-    --shadow-glow-cyan: 0 0 30px hsl(190 70% 55% / 0.3);
-    --shadow-glow-gold: 0 0 20px hsl(45 90% 65% / 0.4);
-    --shadow-soft: 0 4px 20px hsl(235 45% 5% / 0.5);
+    --shadow-glow-violet: 0 0 50px hsl(280 85% 65% / 0.35);
+    --shadow-glow-cyan: 0 0 40px hsl(175 85% 50% / 0.35);
+    --shadow-glow-gold: 0 0 35px hsl(42 95% 58% / 0.4);
+    --shadow-glow-rose: 0 0 40px hsl(340 75% 60% / 0.35);
+    --shadow-soft: 0 8px 32px hsl(250 35% 3% / 0.6);
+    --shadow-inner: inset 0 2px 10px hsl(250 35% 3% / 0.3);
 
     /* Sidebar */
-    --sidebar-background: 235 40% 12%;
-    --sidebar-foreground: 220 30% 95%;
-    --sidebar-primary: 270 60% 65%;
-    --sidebar-primary-foreground: 235 45% 8%;
-    --sidebar-accent: 235 35% 18%;
-    --sidebar-accent-foreground: 220 30% 95%;
-    --sidebar-border: 235 30% 22%;
-    --sidebar-ring: 270 60% 65%;
+    --sidebar-background: 250 30% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 280 85% 65%;
+    --sidebar-primary-foreground: 250 35% 5%;
+    --sidebar-accent: 250 25% 14%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 250 25% 18%;
+    --sidebar-ring: 280 85% 65%;
   }
 }
 
@@ -76,57 +91,227 @@
   }
 
   body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-family: 'Outfit', sans-serif;
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Sora', sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Outfit', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     @apply font-semibold tracking-tight;
   }
 }
 
 @layer components {
+  /* Glass Morphism Cards */
   .glass-card {
-    @apply bg-card/80 backdrop-blur-xl border border-border/50 rounded-2xl;
-    background: linear-gradient(145deg, hsl(235 40% 14% / 0.9) 0%, hsl(235 40% 10% / 0.9) 100%);
+    @apply relative backdrop-blur-2xl border border-border/40 rounded-3xl overflow-hidden;
+    background: linear-gradient(
+      135deg,
+      hsl(250 30% 10% / 0.85) 0%,
+      hsl(250 30% 6% / 0.9) 100%
+    );
   }
 
+  .glass-card-vibrant {
+    @apply relative backdrop-blur-2xl border border-primary/20 rounded-3xl overflow-hidden;
+    background: linear-gradient(
+      145deg,
+      hsl(280 40% 12% / 0.9) 0%,
+      hsl(250 30% 8% / 0.95) 100%
+    );
+  }
+
+  /* Cosmic Glow Effects */
   .cosmic-glow {
-    box-shadow: 0 0 60px hsl(270 60% 65% / 0.2), 0 0 100px hsl(190 70% 55% / 0.1);
+    box-shadow: 
+      0 0 60px hsl(280 85% 65% / 0.15),
+      0 0 120px hsl(175 85% 50% / 0.1),
+      0 0 180px hsl(280 85% 65% / 0.05);
   }
 
+  .cosmic-glow-intense {
+    box-shadow: 
+      0 0 80px hsl(280 85% 65% / 0.25),
+      0 0 160px hsl(175 85% 50% / 0.15);
+  }
+
+  /* Gradient Texts */
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(270 60% 75%) 0%, hsl(190 70% 65%) 100%);
+    background-image: linear-gradient(135deg, hsl(280 85% 75%) 0%, hsl(175 85% 60%) 100%);
   }
 
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(42 95% 68%) 0%, hsl(38 90% 55%) 100%);
+  }
+
+  .text-gradient-rose {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(340 75% 70%) 0%, hsl(280 85% 65%) 100%);
+  }
+
+  /* Orb Styles - Planetary */
   .orb {
     @apply rounded-full;
-    background: radial-gradient(circle at 30% 30%, hsl(270 60% 75%) 0%, hsl(270 60% 55%) 50%, hsl(270 60% 35%) 100%);
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(280 85% 80%) 0%, 
+      hsl(280 85% 55%) 40%, 
+      hsl(280 75% 35%) 100%
+    );
   }
 
   .orb-cyan {
-    background: radial-gradient(circle at 30% 30%, hsl(190 70% 75%) 0%, hsl(190 70% 55%) 50%, hsl(190 70% 35%) 100%);
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(175 85% 75%) 0%, 
+      hsl(175 85% 50%) 40%, 
+      hsl(175 70% 30%) 100%
+    );
   }
 
   .orb-gold {
-    background: radial-gradient(circle at 30% 30%, hsl(45 90% 85%) 0%, hsl(45 90% 65%) 50%, hsl(45 90% 45%) 100%);
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(42 95% 80%) 0%, 
+      hsl(42 95% 58%) 40%, 
+      hsl(42 85% 38%) 100%
+    );
   }
 
-  .orb-pink {
-    background: radial-gradient(circle at 30% 30%, hsl(330 70% 80%) 0%, hsl(330 70% 60%) 50%, hsl(330 70% 40%) 100%);
+  .orb-rose {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(340 75% 80%) 0%, 
+      hsl(340 75% 60%) 40%, 
+      hsl(340 65% 40%) 100%
+    );
   }
 
+  .orb-indigo {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(245 70% 75%) 0%, 
+      hsl(245 70% 50%) 40%, 
+      hsl(245 60% 30%) 100%
+    );
+  }
+
+  .orb-neutral {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(220 15% 75%) 0%, 
+      hsl(220 15% 55%) 40%, 
+      hsl(220 10% 35%) 100%
+    );
+  }
+
+  /* Badge Orbs */
+  .badge-gold {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(42 95% 85%) 0%, 
+      hsl(42 95% 58%) 40%, 
+      hsl(38 90% 40%) 100%
+    );
+    box-shadow: 0 0 30px hsl(42 95% 58% / 0.5);
+  }
+
+  .badge-silver {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(220 20% 85%) 0%, 
+      hsl(220 15% 70%) 40%, 
+      hsl(220 10% 50%) 100%
+    );
+    box-shadow: 0 0 25px hsl(220 15% 70% / 0.4);
+  }
+
+  .badge-copper {
+    background: radial-gradient(circle at 30% 25%, 
+      hsl(25 80% 70%) 0%, 
+      hsl(25 80% 50%) 40%, 
+      hsl(20 70% 35%) 100%
+    );
+    box-shadow: 0 0 20px hsl(25 80% 50% / 0.4);
+  }
+
+  /* Constellation & Stars */
   .star {
-    @apply absolute rounded-full bg-white/80;
+    @apply absolute rounded-full;
+    background: radial-gradient(circle, hsl(45 100% 95%) 0%, hsl(45 100% 70%) 100%);
     animation: twinkle 3s ease-in-out infinite;
   }
 
   .constellation-line {
-    stroke: hsl(270 60% 65% / 0.3);
-    stroke-width: 1;
-    stroke-dasharray: 4 4;
+    stroke: url(#constellation-gradient);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    filter: drop-shadow(0 0 4px hsl(280 85% 65% / 0.5));
+  }
+
+  /* Progress Circle */
+  .progress-ring {
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+  }
+
+  .progress-ring-segment {
+    fill: none;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.5s ease;
+  }
+
+  /* Chat Bubbles */
+  .chat-bubble-ai {
+    @apply relative rounded-3xl rounded-bl-lg px-5 py-4;
+    background: linear-gradient(135deg, 
+      hsl(250 30% 12%) 0%, 
+      hsl(280 25% 10%) 100%
+    );
+    border: 1px solid hsl(280 85% 65% / 0.2);
+  }
+
+  .chat-bubble-user {
+    @apply relative rounded-3xl rounded-br-lg px-5 py-4;
+    background: linear-gradient(135deg, 
+      hsl(280 40% 20%) 0%, 
+      hsl(250 30% 15%) 100%
+    );
+    border: 1px solid hsl(280 85% 65% / 0.3);
+  }
+
+  /* Floating Action Button */
+  .fab {
+    @apply rounded-full flex items-center justify-center;
+    background: linear-gradient(135deg, 
+      hsl(280 85% 65%) 0%, 
+      hsl(265 75% 55%) 100%
+    );
+    box-shadow: 
+      0 8px 30px hsl(280 85% 65% / 0.4),
+      0 4px 10px hsl(250 35% 5% / 0.3);
+  }
+
+  /* Input Glow */
+  .input-glow:focus-within {
+    box-shadow: 0 0 0 3px hsl(280 85% 65% / 0.2);
+  }
+
+  /* Category Cards */
+  .category-card {
+    @apply relative overflow-hidden rounded-2xl border border-border/30 p-5;
+    background: linear-gradient(145deg, 
+      hsl(250 30% 10% / 0.7) 0%, 
+      hsl(250 30% 7% / 0.8) 100%
+    );
+    backdrop-filter: blur(10px);
+  }
+
+  .category-card::before {
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    content: '';
+    background: linear-gradient(135deg, 
+      hsl(280 85% 65% / 0.1) 0%, 
+      hsl(175 85% 50% / 0.05) 100%
+    );
+  }
+
+  .category-card:hover::before {
+    @apply opacity-100;
   }
 }
 
@@ -135,67 +320,153 @@
     animation: float 6s ease-in-out infinite;
   }
 
+  .animate-float-slow {
+    animation: float 8s ease-in-out infinite;
+  }
+
   .animate-pulse-soft {
     animation: pulse-soft 4s ease-in-out infinite;
+  }
+
+  .animate-pulse-gentle {
+    animation: pulse-gentle 6s ease-in-out infinite;
   }
 
   .animate-glow {
     animation: glow 3s ease-in-out infinite;
   }
 
+  .animate-glow-slow {
+    animation: glow-slow 5s ease-in-out infinite;
+  }
+
   .animate-fade-up {
     animation: fade-up 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
   }
 
   .animate-scale-in {
     animation: scale-in 0.4s ease-out forwards;
   }
+
+  .animate-slide-up {
+    animation: slide-up 0.5s ease-out forwards;
+  }
+
+  .animate-orbit {
+    animation: orbit 20s linear infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin 12s linear infinite;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s linear infinite;
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
 }
 
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
+  50% { transform: translateY(-12px); }
 }
 
 @keyframes pulse-soft {
-  0%, 100% { opacity: 0.6; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.05); }
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.8; }
 }
 
 @keyframes glow {
-  0%, 100% { box-shadow: 0 0 20px hsl(270 60% 65% / 0.3); }
-  50% { box-shadow: 0 0 40px hsl(270 60% 65% / 0.5); }
+  0%, 100% { 
+    box-shadow: 0 0 20px hsl(280 85% 65% / 0.3), 0 0 40px hsl(280 85% 65% / 0.1);
+  }
+  50% { 
+    box-shadow: 0 0 40px hsl(280 85% 65% / 0.5), 0 0 60px hsl(280 85% 65% / 0.2);
+  }
+}
+
+@keyframes glow-slow {
+  0%, 100% { 
+    box-shadow: 0 0 30px hsl(175 85% 50% / 0.2);
+  }
+  50% { 
+    box-shadow: 0 0 50px hsl(175 85% 50% / 0.35);
+  }
 }
 
 @keyframes twinkle {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.2); }
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.3); }
 }
 
 @keyframes fade-up {
-  from { opacity: 0; transform: translateY(20px); }
+  from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 @keyframes scale-in {
-  from { opacity: 0; transform: scale(0.9); }
+  from { opacity: 0; transform: scale(0.92); }
   to { opacity: 1; transform: scale(1); }
 }
 
-/* Scrollbar styling */
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 5px;
 }
 
 ::-webkit-scrollbar-track {
-  background: hsl(235 45% 10%);
+  background: hsl(250 35% 8%);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(270 60% 45%);
+  background: linear-gradient(180deg, hsl(280 85% 55%) 0%, hsl(265 75% 45%) 100%);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(270 60% 55%);
+  background: linear-gradient(180deg, hsl(280 85% 65%) 0%, hsl(265 75% 55%) 100%);
+}
+
+/* Focus visible styles */
+:focus-visible {
+  outline: 2px solid hsl(280 85% 65%);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: hsl(280 85% 65% / 0.3);
+  color: hsl(210 40% 98%);
 }
