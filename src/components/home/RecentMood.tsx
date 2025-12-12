@@ -1,23 +1,37 @@
-import { ArrowRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 
-const moodData = [
-  { day: "Mon", mood: 7, color: "from-cosmic-cyan to-cosmic-purple" },
-  { day: "Tue", mood: 5, color: "from-cosmic-pink to-cosmic-purple" },
-  { day: "Wed", mood: 8, color: "from-cosmic-gold to-cosmic-cyan" },
-  { day: "Thu", mood: 6, color: "from-cosmic-purple to-cosmic-pink" },
-  { day: "Fri", mood: 9, color: "from-cosmic-cyan to-cosmic-gold" },
-  { day: "Sat", mood: 7, color: "from-cosmic-purple to-cosmic-cyan" },
-  { day: "Sun", mood: 8, color: "from-cosmic-gold to-cosmic-purple" },
+const weekDays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+const recentMoods = [
+  { day: 0, mood: 7, emotion: "calm" },
+  { day: 1, mood: 6, emotion: "neutral" },
+  { day: 2, mood: 8, emotion: "happy" },
+  { day: 3, mood: 5, emotion: "anxious" },
+  { day: 4, mood: 7, emotion: "calm" },
+  { day: 5, mood: 9, emotion: "excited" },
+  { day: 6, mood: 8, emotion: "happy" },
 ];
 
+const emotionColors: Record<string, string> = {
+  calm: "orb-cyan",
+  happy: "orb-gold",
+  anxious: "orb-rose",
+  sad: "orb-indigo",
+  excited: "orb",
+  neutral: "orb-neutral",
+};
+
 export function RecentMood() {
+  const today = new Date().getDay();
+
   return (
     <div className="glass-card p-5">
-      <div className="flex items-center justify-between mb-5">
-        <h3 className="text-lg font-semibold text-foreground">This Week's Sky</h3>
+      <div className="flex items-center justify-between mb-4">
+        <h3 className="font-display text-lg font-semibold text-foreground">This Week's Sky</h3>
         <Link 
-          to="/emotions" 
+          to="/sky" 
           className="flex items-center gap-1 text-sm text-primary hover:text-primary/80 transition-colors"
         >
           View all <ArrowRight className="w-4 h-4" />
@@ -25,24 +39,50 @@ export function RecentMood() {
       </div>
 
       <div className="flex items-end justify-between gap-2">
-        {moodData.map((item, index) => (
-          <div key={item.day} className="flex flex-col items-center gap-2 flex-1">
-            <div 
-              className="w-full rounded-xl bg-gradient-to-t opacity-80 transition-all duration-300 hover:opacity-100"
-              style={{ 
-                height: `${item.mood * 8}px`,
-                background: `linear-gradient(to top, hsl(var(--cosmic-purple)), hsl(var(--cosmic-cyan)))`
-              }}
-            />
-            <span className="text-xs text-muted-foreground">{item.day}</span>
-          </div>
-        ))}
+        {recentMoods.map((item) => {
+          const isToday = item.day === today;
+          
+          return (
+            <div key={item.day} className="flex-1 flex flex-col items-center gap-2">
+              <div className="relative w-full flex justify-center">
+                <div
+                  className={cn(
+                    "w-8 h-8 rounded-full transition-all duration-500 cursor-pointer hover:scale-125",
+                    emotionColors[item.emotion],
+                    isToday && "ring-2 ring-primary ring-offset-2 ring-offset-background"
+                  )}
+                  style={{
+                    marginBottom: `${(item.mood - 5) * 6}px`,
+                    boxShadow: `0 0 ${12 + item.mood * 2}px hsl(var(--cosmic-${item.emotion === 'happy' ? 'gold' : item.emotion === 'calm' ? 'cyan' : 'violet'}) / 0.4)`,
+                  }}
+                />
+              </div>
+              
+              <span className={cn(
+                "text-xs font-medium transition-colors",
+                isToday ? "text-primary" : "text-muted-foreground"
+              )}>
+                {weekDays[item.day]}
+              </span>
+            </div>
+          );
+        })}
       </div>
 
-      <div className="mt-4 pt-4 border-t border-border/30">
-        <p className="text-sm text-muted-foreground">
-          Your week has been mostly calm with positive energy. Keep it up! ✨
-        </p>
+      {/* Legend */}
+      <div className="flex items-center justify-center gap-4 mt-5 pt-4 border-t border-border/30">
+        <div className="flex items-center gap-1.5">
+          <div className="w-2.5 h-2.5 orb-gold rounded-full" />
+          <span className="text-xs text-muted-foreground">Happy</span>
+        </div>
+        <div className="flex items-center gap-1.5">
+          <div className="w-2.5 h-2.5 orb-cyan rounded-full" />
+          <span className="text-xs text-muted-foreground">Calm</span>
+        </div>
+        <div className="flex items-center gap-1.5">
+          <div className="w-2.5 h-2.5 orb rounded-full" />
+          <span className="text-xs text-muted-foreground">Excited</span>
+        </div>
       </div>
     </div>
   );

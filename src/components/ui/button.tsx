@@ -5,19 +5,19 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-2xl text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow-purple hover:shadow-glow-purple/70",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow-violet/30",
         destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+        outline: "border border-border bg-transparent hover:bg-secondary hover:text-foreground",
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-accent hover:text-accent-foreground",
+        ghost: "hover:bg-secondary hover:text-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        cosmic: "bg-gradient-to-r from-primary to-accent text-foreground font-semibold shadow-glow-purple hover:shadow-glow-cyan transition-shadow",
-        glass: "bg-card/50 backdrop-blur-lg border border-border/50 text-foreground hover:bg-card/70",
-        glow: "bg-primary/20 border border-primary/50 text-primary hover:bg-primary/30 hover:border-primary shadow-glow-purple",
+        cosmic: "bg-gradient-to-r from-primary to-cosmic-purple text-primary-foreground hover:opacity-90 shadow-glow-violet/40",
+        glass: "glass-card border-primary/20 text-foreground hover:bg-primary/10",
+        glow: "bg-cosmic-gold/90 text-background hover:bg-cosmic-gold shadow-glow-gold/50",
       },
       size: {
         default: "h-10 px-4 py-2",

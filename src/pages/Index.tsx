@@ -1,6 +1,6 @@
 import { AppLayout } from "@/components/layout/AppLayout";
 import { WelcomeHeader } from "@/components/home/WelcomeHeader";
-import { DailyChallenge } from "@/components/home/DailyChallenge";
+import { WeeklyChallenge } from "@/components/home/WeeklyChallenge";
 import { QuickStats } from "@/components/home/QuickStats";
 import { RecentMood } from "@/components/home/RecentMood";
 
@@ -11,7 +11,7 @@ const Index = () => {
         <WelcomeHeader />
         
         <div className="space-y-5">
-          <DailyChallenge />
+          <WeeklyChallenge />
           <QuickStats />
           <RecentMood />
         </div>
